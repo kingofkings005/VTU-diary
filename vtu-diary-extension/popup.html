@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>VTU Diary Helper</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <h1>Project Diary Batch</h1>
+      <p class="hint">Use your signed-in VTU Internyet tab. This helper never asks for your password.</p>
+      <label for="csvFile">Choose the diary CSV</label>
+      <input id="csvFile" type="file" accept=".csv,text/csv">
+      <div id="status" role="status">Select a CSV to validate it.</div>
+      <div id="preview" hidden></div>
+      <button id="start" disabled>Start batch</button>
+      <button id="resume" type="button" hidden>Resume saved batch</button>
+      <button id="stop" type="button" hidden>Stop after this entry</button>
+      <p class="small">You must complete any human verification yourself. Use Stop after this entry to save progress; Resume saved batch continues from the saved date.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "VTU Project Diary Batch Helper",
+  "version": "1.2.0",
+  "description": "Fill NexaMind project diary entries from a CSV in your signed-in VTU tab.",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": ["https://vtu.internyet.in/*"],
+  "action": {
+    "default_title": "VTU Diary Batch Helper",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://vtu.internyet.in/dashboard/student/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

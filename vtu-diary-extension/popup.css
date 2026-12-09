@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { width: 360px; margin: 0; color: #17212f; background: #f4f7fb; font: 14px/1.45 "Segoe UI", sans-serif; }
+main { padding: 18px; }
+h1 { margin: 0 0 8px; font-size: 19px; }
+p { margin: 0 0 13px; }
+.hint { color: #526174; }
+label { display: block; margin-bottom: 6px; font-weight: 600; }
+input[type=file] { display: block; width: 100%; padding: 9px; border: 1px solid #c8d1dd; border-radius: 8px; background: white; }
+#status { margin: 12px 0; color: #39495d; }
+#status.error { color: #a12626; }
+#preview { max-height: 150px; overflow: auto; padding: 8px; border: 1px solid #d7e0eb; border-radius: 8px; background: white; font-size: 12px; }
+button { width: 100%; margin-top: 12px; padding: 10px 12px; border: 0; border-radius: 8px; color: white; background: #245cdb; font-size: 14px; font-weight: 700; cursor: pointer; }
+button:disabled { background: #aab7c9; cursor: not-allowed; }
+.small { margin: 12px 0 0; color: #69778a; font-size: 11px; }
